@@ -1,0 +1,4 @@
+[
+ {"id":"I-1","invoice_number":"DEMO1","po":"PO-1","vendor":"Demo Supplies","currency":"USD","subtotal":"35.00","lines":[{"sku":"PAPER","qty":"10","unit_price":"3.50"}]},
+ {"id":"I-2","invoice_number":"DEMO2","po":"PO-1","vendor":"Demo Supplies","currency":"USD","subtotal":"40.00","lines":[{"sku":"PAPER","qty":"10","unit_price":"4.00"}]}
+]
