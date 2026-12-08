@@ -1,0 +1,32 @@
+[
+  {
+    "invoice": "I-1",
+    "purchase_order": "PO-1",
+    "status": "ready_for_reviewer",
+    "flags": [],
+    "checks": [
+      {
+        "sku": "PAPER",
+        "invoice": "35.00",
+        "order": "35.00"
+      }
+    ],
+    "next_step": "Send to qualified reviewer; no payment authorization"
+  },
+  {
+    "invoice": "I-2",
+    "purchase_order": "PO-1",
+    "status": "escalate",
+    "flags": [
+      "price_mismatch:PAPER"
+    ],
+    "checks": [
+      {
+        "sku": "PAPER",
+        "invoice": "40.00",
+        "order": "35.00"
+      }
+    ],
+    "next_step": "Ask supervisor to resolve exceptions"
+  }
+]
